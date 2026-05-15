@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRICK BUSTER ▓ 复古减压</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="crt">
+    <div class="cabinet">
+      <div class="marquee">
+        <span class="marquee-text">▓ B R I C K &nbsp; B U S T E R ▓</span>
+        <span class="marquee-sub">— INSERT COIN TO RELAX —</span>
+      </div>
+
+      <div class="hud">
+        <div class="hud-cell"><span class="hud-label">SCORE</span><span id="score">0000</span></div>
+        <div class="hud-cell"><span class="hud-label">HI</span><span id="hi">0000</span></div>
+        <div class="hud-cell"><span class="hud-label">LIVES</span><span id="lives">♥♥♥</span></div>
+        <div class="hud-cell"><span class="hud-label">LV</span><span id="level">1</span></div>
+      </div>
+
+      <div class="screen-wrap">
+        <canvas id="game" width="480" height="600"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-inner">
+            <h1>BRICK BUSTER</h1>
+            <p class="blink">PRESS &nbsp;SPACE&nbsp; OR &nbsp;CLICK&nbsp; TO START</p>
+            <p class="hint">← → / 鼠标移动挡板 &nbsp;·&nbsp; P 暂停 &nbsp;·&nbsp; M 静音</p>
+          </div>
+        </div>
+        <div class="scanlines"></div>
+        <div class="vignette"></div>
+      </div>
+
+      <div class="footer">
+        <span>© 198X RETRO ARCADE</span>
+        <span class="muted" id="muted">♪ ON</span>
+      </div>
+    </div>
+  </div>
+  <script src="./game.js"></script>
+</body>
+</html>
